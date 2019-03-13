@@ -5,6 +5,7 @@ mkdir src
 bzr branch lp:tarmac
 
 #Install build tools python
+ sudo apt-get install python-setuptools
 ./setup.py build
 
 sudo -s
