@@ -1,4 +1,4 @@
-====== Coding Guidelines ======
+# Coding Guidelines
 
 To make the code in TAPAAL consistent between different development teams all code should following the following guidelines.
 All new patches to TAPAAL will be reviewed against these coding guidelines.
@@ -29,7 +29,7 @@ for (int i=0; i<10;i++){
 }
 </code>
 
-===== Debug output =====
+## Debug output 
 Never use System.out.println or similar for sending debug information to the console.
 Always use the logging-framework (dk.aau.cs.debug.Logger)
 
@@ -37,10 +37,10 @@ Always use the logging-framework (dk.aau.cs.debug.Logger)
 Logger.log("This works")
 </code>
 
-===== Exceptions =====
+## Exceptions
 
 There is a big discussion on if we use checked or unchecked exceptions. See http://www.ibm.com/developerworks/java/library/j-jtp05254.html for arguments. In TAPAAL we adopt a pragmatical approach where the programmer decides whether a exceptions in checked or uncheked, as long as he can argue for his dission.
 
-===== Constructors ====
+## Constructors 
 
 Always create a Constructor for a class (also the default constructor). All class should have a main constructor, call by all other constructors. The main constructor must always call super.
