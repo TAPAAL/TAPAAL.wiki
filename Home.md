@@ -3,4 +3,4 @@ to public editable pages.
 
 To read more about TAPAAL visit our webpage www.tapaal.net.
 
-We are currently moving the wiki pages from wiki.tapaal.net to github.com
+_**We are currently moving the wiki pages from wiki.tapaal.net to github.com, some pages might be pending syntax changes**_
