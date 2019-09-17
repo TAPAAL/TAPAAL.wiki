@@ -29,7 +29,7 @@ Where "Full Name <email@domain>" is replaced by your name and email.
 
 Make sure that your email address is correctly registered on launchpad (Hint, you can have more than one).
 
-==== Make a branch ====
+## Make a branch 
 
 To work on tapaal you first need to create a feature branch. This is done by
 
