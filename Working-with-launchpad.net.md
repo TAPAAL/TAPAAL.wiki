@@ -95,7 +95,7 @@ If the branch is not already there, it will be created. If you collaborate with 
 
 ## Getting your branch into trunk 
 
-In order to get you code into trunk you need to create a [[https://help.launchpad.net/Code/Review|merge request]] on launchpad. Remember to set a commit message in the interface, else it will not be merged.
+In order to get you code into trunk you need to create a [merge request](https://help.launchpad.net/Code/Review) on launchpad. Remember to set a commit message in the interface, else it will not be merged.
 
 In order to get merged you commit need the following status:
 
