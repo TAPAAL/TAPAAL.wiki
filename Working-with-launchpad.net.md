@@ -73,10 +73,10 @@ bzr whoami
 ```
 This will show you your name and email as registered on launchpad e.g. "Kenneth Yrke Joergensen <mail@yrke.dk>",
 if this is not the case, please correct it by running the command
-<code bash>
+``` bash
 bzr whoami 'Full Name <email@domain>'
-</code>
-Where "Full Name <email@domain>"is replaced by your name and email.
+``` 
+Where "Full Name <email@domain>" is replaced by your name and email.
 
 Make sure that your email address is correctly registered on launchpad (Hint, you can have more than one).
 
@@ -84,9 +84,9 @@ Make sure that your email address is correctly registered on launchpad (Hint, yo
 
 To work on tapaal you first need to create a feature branch. This is done by
 
-<code bash>
+``` bash
   bzr branch lp:tapaal branchname
-</code>
+``` 
 
 We suggest to name branches for bug fixes according to the bug number (eg tapaal-fix-832652).
 
@@ -104,9 +104,9 @@ Before committing remember to go through the following steps.
 ## Commiting 
 When you commit a bugfix to a TAPAAL branch always remember to add the --fixes to the commit.
 
-<code bash>
+``` bash
 bzr ci --fixes=lp:1234   # Where 1234 is a bug ID
-</code>
+```
 
 Always remember to specify a meaningful commit message.
 ## Commit message 
@@ -138,9 +138,9 @@ In order to make the commit message look good, remember to brak lines before
 
 In order for other to see your branch you need to upload it to launchpad. This is done using
 
-<code bash>
+``` bash
 bzr push lp:~username/tapaal/branchname
-</code>
+```
 
 If the branch is not already there, it will be created. If you collaborate with other on a branch you can push it to a team by replacing ~username with ~team-name
 
@@ -188,13 +188,13 @@ bzr switch -b .r/bugfix-1234
 ```
 
 To switch between branches run:
-<code bash>
+``` bash
 bzr switch <Branchname>
-</code>
+``` 
 Eg. to switch to trunk run bzr switch tapaal. You do not need to include .r/, as switch is relative to the current branch path.
 
 To list all branches:
-<code bash>
+``` bash
 ls .r
-</code>
+```
 See more on http://www.taoeffect.com/blog/2009/06/using-bazaar-like-git-repoalias-plugin/
