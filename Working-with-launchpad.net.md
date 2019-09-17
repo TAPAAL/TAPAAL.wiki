@@ -13,58 +13,7 @@ This means that it is not possible to directly push/commit to trunk and series b
 
 If you prefer a git like workflow, with one repository with all branches you can also do this with bzr, see section "Working with a shared repository"
 ## Working with Bazaar 
-### Before committing the first time 
-
-Before committing make sure that you are properly identified by launchpad and bzr by running:
-``` bash
-bzr whoami
-```
-This will show you your name and email as registered on launchpad e.g. "Kenneth Yrke Joergensen <mail@yrke.dk>",
-if this is not the case, please correct it by running the command
-``` bash
-bzr whoami 'Full Name <email@domain>'
-```
-Where "Full Name <email@domain>"is replaced by your name and email.
-
-Make sure that your email address is correctly registered on launchpad (Hint, you can have more than one).
-
-## Make a branch 
-
-To work on tapaal you first need to create a feature branch. This is done by
-
-``` bash
-  bzr branch lp:tapaal branchname
-```
-
-We suggest to name branches for bug fixes according to the bug number (eg tapaal-fix-832652).
-
-Now hack way.
-
-## Before Committing 
-
-Before committing remember to go through the following steps.
-  - Check that the commit implements the feature it is meant to. A commit should be a complete and comprehensive patch to the system. Do not split up a change in many small commits.
-  - Check that no new files are forgotten by running bzr status
-  - Check that debug-code or other test changes are not included in the commit by running "bzr diff" and LOOK through the diff.
-  - Check that the code still builds (run make)
-  - Now you are ready to commit.
-
-## Commiting 
-
-
-The TAPAAL project uses www.launchpad.net for code-hosting and bug management.
-
-The TAPAAL project is hosted at: www.launchpad.net/tapaal
-
-All developers are encourage to get familiar with launchpad.net.
-To get an overview of the features available in launchpad we recommend reading the introduction tour: http://launchpad.net/+tour/index.
-All core developers is expected to have read the launchpad help pages: https://help.launchpad.net/
-
-TAPAAL uses a Decentralized with automatic gatekeeper workflow for bazaar (see http://wiki.bazaar.canonical.com/Workflows).
-This means that it is not possible to directly push/commit to trunk and series brances.
-
-If you prefer a git like workflow, with one repository with all branches you can also do this with bzr, see section "Working with a shared repository"
-# Working with Bazaar 
+ 
 ## Before committing the first time 
 
 Before committing make sure that you are properly identified by launchpad and bzr by running:
