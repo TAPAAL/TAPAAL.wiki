@@ -1,4 +1,8 @@
-<code>
+# Tarmac build system configuration
+
+Setup notes
+
+``` bash
 mkdir tarmac-trunk
 cd tarmac-trunk
 mkdir src
@@ -12,9 +16,9 @@ sudo -s
 export PYTHONPATH=/data/software/tarmac/tarmac-trunk/lib/python2.7/site-packages/
 ./setup.py install --prefix /data/software/tarmac/tarmac-trunk
 
-</code>
+``` 
 
-<code>
+``` bash
 runTarmac
 #(changes location of config file and cred file)
 export PYTHONPATH=/data/software/tarmac/tarmac-trunk/lib/python2.7/site-packages/
@@ -26,4 +30,4 @@ touch tarmac.conf
 
 Janitor login in bzr? 
 
-</code>
+``` 
