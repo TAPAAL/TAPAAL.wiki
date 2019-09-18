@@ -45,6 +45,7 @@ Now hack way.
 
 Before committing remember to go through the following steps.
   - Check that the commit implements the feature it is meant to. A commit should be a complete and comprehensive patch to the system. Do not split up a change in many small commits.
+  - Please avoid mixing features and refactorings in the same branches. Instead split your refactoring out in a separate branch. Having a mixture of features and refactorings in the same branch makes it harder to resolve merge conflicts.
   - Check that no new files are forgotten by running bzr status
   - Check that debug-code or other test changes are not included in the commit by running "bzr diff" and LOOK through the diff.
   - Check that the code still builds (run make)
