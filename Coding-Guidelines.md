@@ -45,3 +45,7 @@ There is a big discussion on if we use checked or unchecked exceptions. See http
 ## Constructors 
 
 Always create a Constructor for a class (also the default constructor). All class should have a main constructor, call by all other constructors. The main constructor must always call super.
+
+## Types 
+
+We always prefer using Double over float, as java internally uses Double to represent floating point numbers. Unless there is a provable performance gain in using float, we always use Double. 
