@@ -8,6 +8,7 @@ Remember to set JAVA_HOME to point to the location of your JDK.
 List of commands (see gradlew tasks --all for all)
   * run - build and run the source
   * build - build the source
+  * test - run unit tests
   * jar - make a jar file
   * assemble - make a release build
 
