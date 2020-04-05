@@ -1,6 +1,6 @@
 # Test Plan
 
-P
+Peter Tests
 * Drawing
   * Drawing of places, transitions, arc, transport arcs, inhibitor arcs and notes and undo - works
   * Two arcs with same source and target correctly triggers error - works
