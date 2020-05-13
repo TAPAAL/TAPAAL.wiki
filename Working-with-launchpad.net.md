@@ -48,14 +48,15 @@ Before committing remember to go through the following steps.
   - Please avoid mixing features and refactorings in the same branches. Instead split your refactoring out in a separate branch. Having a mixture of features and refactorings in the same branch makes it harder to resolve merge conflicts.
   - Check that no new files are forgotten by running bzr status
   - Check that debug-code or other test changes are not included in the commit by running "bzr diff" and LOOK through the diff.
-  - Check that the code still builds (run make)
+  - Check that the code still builds and tests passes (run gradlew build)
+  - Check that TAPAAL still runs after changes (run gardlew run)
   - Now you are ready to commit.
 
 ## Commiting 
-When you commit a bugfix to a TAPAAL branch always remember to add the --fixes to the commit.
+When you commit a bugfix/feature to a TAPAAL branch always remember to add the --fixes to the commit.
 
 ``` bash
-bzr ci --fixes=lp:1234   # Where 1234 is a bug ID
+bzr ci --fixes=lp:1234   # Where 1234 is a bug/feature ID
 ```
 
 Always remember to specify a meaningful commit message.
@@ -70,7 +71,7 @@ For larger patches give a short and concise description in summary line.
 Use a blank line before giving a longer description of the patch.
 
 If you are fixing a bug, always remember to specify the bug number in the
-commit message summary. Eg. "Fix for bug #1234". (Also even if you use --fixes on the commit, not all tools are able to use the --fixes flag)
+commit message summary. Eg. "Fix for bug #1234". (Also even if you use --fixes on the commit, not all tools are able to understand the --fixes flag)
 
 Example commit message (fictive):
 ```
@@ -96,8 +97,11 @@ If the branch is not already there, it will be created. If you collaborate with 
 
 ## Getting your branch into trunk 
 
-In order to get you code into trunk you need to create a [merge request](https://help.launchpad.net/Code/Review) on launchpad. Remember to set a commit message in the interface, else it will not be merged.
+In order to get you code into trunk you need to create a [merge request](https://help.launchpad.net/Code/Review) on launchpad.
 
+After submitting a merge request, one or more of the TAPAAL dev team will review your changes. This might include comments and request for code changes. After the review is approved (and including code changes), the merge request will be set to approved and will be merged by the TAPAAL core team.
+
+Merges are automatically done every five minutes. (Automatic merging is currently disabled, merges will be done by the TAPAAL core team)
 In order to get merged you commit need the following status:
 
   - The merge requested has the status approved
@@ -106,10 +110,9 @@ In order to get merged you commit need the following status:
   - The request has a commit message
   - The java code builds without errors after the merge
 
-Merges are automatically done every five minutes.
+
 
 # Bug Status 
-
 
 Remember to set a bug status:
 Read on https://wiki.ubuntu.com/Bugs/Status what a status means.
