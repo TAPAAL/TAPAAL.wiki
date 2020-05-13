@@ -1,4 +1,4 @@
-TAPAAL offers two ways to build the source, using make or gradle.
+TAPAAL offers two ways to build the source gradle.
 
 To build / run tapaal during development we recommend using the new gradle build scripts. Most IDEs understands and integrates this into the gui.
 
@@ -12,4 +12,3 @@ List of commands (see gradlew tasks --all for all)
   * jar - make a jar file
   * assemble - make a release build
 
-**For official builds please ONLY use the makefiles using "make release"**
