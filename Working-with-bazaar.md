@@ -2,6 +2,8 @@
 
   * For linux/mac: use https://www.breezy-vcs.org/
   * For Windows: https://chocolatey.org/packages/bzr
+
+(breezy is a branch of bazaar still under active development)
  
 # Working with a shared (git-like) repository 
 
