@@ -16,4 +16,4 @@ To run TAPAAL from IntelliJ select the Gradle tab (normally in the right pane), 
 
 From now on you can run and debug using the play/debug button in the tool menu.
 
-To avoid having to setup IntelliJ for each branch you can [configure bzr to work from a single repo](https://github.com/TAPAAL/TAPAAL/wiki/Working-with-launchpad.net#working-with-a-shared-git-like-repository)
+To avoid having to setup IntelliJ for each branch you can [configure bzr to work from a single repo](https://github.com/TAPAAL/TAPAAL/wiki/Working-with-bazaar#working-with-a-shared-git-like-repository)
