@@ -1,3 +1,8 @@
+* Installing bazaar 
+* Rename / Move files
+* Resolve conflict
+* Working with a shared (git-like) repository 
+
 # Installing bazaar 
 
   * For linux/mac: use https://www.breezy-vcs.org/
@@ -5,15 +10,13 @@
 
 (breezy is a branch of bazaar still under active development)
 
-## Tips and Tricks
-
-### Rename / Move files
+# Rename / Move files
 When renaming (refactoring) a file from the IDE bzr can automatically detect the file moved by using
 ```
 bzr mv --auto
 ```
 
-### Resolve conflict
+# Resolve conflict
 Bzr can automatically detect files where (text) conflicts are resolved:
 ```
 bzr resolve 
@@ -21,7 +24,7 @@ bzr resolve
 
 
  
-## Working with a shared (git-like) repository 
+# Working with a shared (git-like) repository 
 
 If you prefer working within a git-like manner, with one repository with several branches, this can also be done with bazaar.
 This workflow is very practical when working with an IDE like IntelliJ, as you can set up one project folder and then easily switch between branches without having to do any changes in the IDE.
