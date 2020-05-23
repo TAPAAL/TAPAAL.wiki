@@ -9,10 +9,17 @@
 
 ### Rename / Move files
 When renaming (refactoring) a file from the IDE bzr can automatically detect the file moved by using
-
 ```
 bzr mv --auto
 ```
+
+### Resolve conflict
+Bzr can automatically detect files where (text) conflicts are resolved:
+```
+bzr resolve 
+```
+
+
  
 ## Working with a shared (git-like) repository 
 
