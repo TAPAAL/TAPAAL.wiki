@@ -24,7 +24,7 @@ To set up a shared repository run:
 mkdir .r
 bzr init-repo --no-trees .
 bzr branch lp:tapaal .r/tapaal
-bzr co --lightweight .\.r\tapaal\ .
+bzr co --lightweight .r/tapaal\ .
 ``` 
 To show you current branch run:
 ``` bash
