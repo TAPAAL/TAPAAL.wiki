@@ -7,7 +7,7 @@
 
 ## Tips and Tricks
 
-### Move files
+### Rename / Move files
 When renaming (refactoring) a file from the IDE bzr can automatically detect the file moved by using
 
 ```
