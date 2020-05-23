@@ -4,8 +4,17 @@
   * For Windows: https://chocolatey.org/packages/bzr
 
 (breezy is a branch of bazaar still under active development)
+
+## Tips and Tricks
+
+### Move files
+When renaming (refactoring) a file from the IDE bzr can automatically detect the file moved by using
+
+```
+bzr mv --auto
+```
  
-# Working with a shared (git-like) repository 
+## Working with a shared (git-like) repository 
 
 If you prefer working within a git-like manner, with one repository with several branches, this can also be done with bazaar.
 This workflow is very practical when working with an IDE like IntelliJ, as you can set up one project folder and then easily switch between branches without having to do any changes in the IDE.
