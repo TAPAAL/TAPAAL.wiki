@@ -3,7 +3,7 @@
   * For linux/mac: use https://www.breezy-vcs.org/
   * For Windows: https://chocolatey.org/packages/bzr
 
-(breezy is a branch of bazaar still under active development)
+(breezy is a branch of bazaar still under active development and with python3 support)
 
 # Rename / Move files
 When renaming (refactoring) a file from the IDE bzr can automatically detect the file moved by using
