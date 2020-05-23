@@ -1,8 +1,3 @@
-* Installing bazaar 
-* Rename / Move files
-* Resolve conflict
-* Working with a shared (git-like) repository 
-
 # Installing bazaar 
 
   * For linux/mac: use https://www.breezy-vcs.org/
