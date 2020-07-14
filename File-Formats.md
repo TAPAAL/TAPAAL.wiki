@@ -19,13 +19,13 @@ The version 1 format was a naive extension of the original PIPE xml/PNML format.
 ``` xml
 <?xml version="1.0" encoding="ISO-8859-1"?><pnml>
     <net id="Net-One" type="P/T net">
-        <labels x="635" y="82" width="105" height="36" border="false">
+        <labels x="636" y="83" width="106" height="37" border="false">
             <text>Annotation No boarder</text>
         </labels>
-        <labels x="626" y="139" width="105" height="36" border="true">
+        <labels x="627" y="140" width="106" height="37" border="true">
             <text>Annotation Transparent</text>
         </labels>
-        <labels x="632" y="43" width="105" height="20" border="true">
+        <labels x="633" y="44" width="106" height="21" border="true">
             <text>Test Annotation</text>
         </labels>
         <place id="P0">
@@ -352,9 +352,9 @@ The version 1 format was a naive extension of the original PIPE xml/PNML format.
                 <value>false</value>
             </tagged>
             <arcpath id="000" x="466" y="52" curvePoint="false"/>
-            <arcpath id="001" x="402" y="117" curvePoint="false"/>
-            <arcpath id="002" x="552" y="132" curvePoint="false"/>
-            <arcpath id="003" x="402" y="192" curvePoint="false"/>
+            <arcpath id="001" x="403" y="118" curvePoint="false"/>
+            <arcpath id="002" x="553" y="133" curvePoint="false"/>
+            <arcpath id="003" x="403" y="193" curvePoint="false"/>
             <arcpath id="004" x="471" y="252" curvePoint="false"/>
             <type value="timed"/>
         </arc>
@@ -381,10 +381,18 @@ The version 1 format was a naive extension of the original PIPE xml/PNML format.
                 <value>false</value>
             </tagged>
             <arcpath id="000" x="252" y="147" curvePoint="false"/>
-            <arcpath id="001" x="252" y="147" curvePoint="false"/>
+            <arcpath id="001" x="253" y="148" curvePoint="false"/>
             <arcpath id="002" x="252" y="237" curvePoint="false"/>
             <type value="transport"/>
         </arc>
+        <queries name="Query Comment/Name Here" traceOption="FASTEST" searchOption="BFS" hashTableSize="null" extrapolationOption="null" reductionOption="ADV_NOSYM">
+            <capacity>
+                <value>3</value>
+            </capacity>
+            <query>
+                <value>E&lt;&gt;(( P3 == 1 ) &amp;&amp; ( P2 == 1 ))</value>
+            </query>
+        </queries>
     </net>
 </pnml>
 ```
