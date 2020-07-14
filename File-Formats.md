@@ -448,3 +448,5 @@ XML Output from version 1.1
 ```
 NB
   *  It seems that transparent annotations property transparent is not saved
+
+![](images/tapaal-feature-test-net-image.png)
