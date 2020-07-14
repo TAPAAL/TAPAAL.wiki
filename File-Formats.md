@@ -11,6 +11,55 @@ When loading a net TAPAAL will first try to load it using the current format, if
 
 In version 3.5.0 the XML files was renamed from XML to tapn, it however still uses the 2.0 file format.
 
+``` XML
+
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<pnml xmlns="http://www.informatik.hu-berlin.de/top/pnml/ptNetb">
+  <net active="true" id="TAPN1" type="P/T net">
+    <labels border="false" height="40" positionX="639" positionY="86" width="109">Annotation No boarder</labels>
+    <labels border="true" height="40" positionX="630" positionY="143" width="109">Annotation Transparent</labels>
+    <labels border="true" height="24" positionX="636" positionY="47" width="109">Test Annotation</labels>
+    <place displayName="true" id="P0" initialMarking="0" invariant="&lt; inf" name="P0" nameOffsetX="-5" nameOffsetY="35" positionX="45" positionY="15"/>
+    <place displayName="true" id="P1" initialMarking="0" invariant="&lt; inf" name="P1" nameOffsetX="-5" nameOffsetY="35" positionX="240" positionY="30"/>
+    <place displayName="true" id="P2" initialMarking="0" invariant="&lt; inf" name="P2" nameOffsetX="-5" nameOffsetY="35" positionX="465" positionY="30"/>
+    <place displayName="true" id="P3" initialMarking="0" invariant="&lt; inf" name="P3" nameOffsetX="-5" nameOffsetY="35" positionX="45" positionY="240"/>
+    <place displayName="true" id="P4" initialMarking="0" invariant="&lt; inf" name="P4" nameOffsetX="-5" nameOffsetY="35" positionX="240" positionY="240"/>
+    <place displayName="true" id="P5" initialMarking="5" invariant="&lt; inf" name="P5" nameOffsetX="-5" nameOffsetY="35" positionX="105" positionY="330"/>
+    <place displayName="false" id="P6" initialMarking="0" invariant="&lt; inf" name="P6" nameOffsetX="-5" nameOffsetY="35" positionX="105" positionY="390"/>
+    <place displayName="true" id="P7" initialMarking="0" invariant="&lt; 6" name="P7" nameOffsetX="-5" nameOffsetY="35" positionX="105" positionY="450"/>
+    <transition angle="0" displayName="true" id="T0" infiniteServer="false" name="T0" nameOffsetX="-5" nameOffsetY="35" positionX="45" positionY="120" priority="0" urgent="false"/>
+    <transition angle="0" displayName="true" id="T1" infiniteServer="false" name="T1" nameOffsetX="-5" nameOffsetY="35" positionX="240" positionY="120" priority="0" urgent="false"/>
+    <transition angle="0" displayName="true" id="T2" infiniteServer="false" name="T2" nameOffsetX="-5" nameOffsetY="35" positionX="465" positionY="240" priority="0" urgent="false"/>
+    <transition angle="45" displayName="true" id="T3" infiniteServer="false" name="T3" nameOffsetX="-5" nameOffsetY="35" positionX="300" positionY="330" priority="0" urgent="false"/>
+    <arc id="P0 to T0" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="P0" target="T0" type="timed" weight="1">
+      <arcpath arcPointType="false" id="0" xCoord="60" yCoord="45"/>
+      <arcpath arcPointType="false" id="1" xCoord="60" yCoord="120"/>
+    </arc>
+    <arc id="P2 to T2" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="P2" target="T2" type="timed" weight="1">
+      <arcpath arcPointType="false" id="0" xCoord="469" yCoord="56"/>
+      <arcpath arcPointType="false" id="1" xCoord="409" yCoord="124"/>
+      <arcpath arcPointType="false" id="2" xCoord="559" yCoord="139"/>
+      <arcpath arcPointType="false" id="3" xCoord="409" yCoord="199"/>
+      <arcpath arcPointType="false" id="4" xCoord="474" yCoord="255"/>
+    </arc>
+    <arc id="T0 to P3" inscription="1" nameOffsetX="0" nameOffsetY="0" source="T0" target="P3" type="normal" weight="1">
+      <arcpath arcPointType="false" id="0" xCoord="60" yCoord="150"/>
+      <arcpath arcPointType="false" id="1" xCoord="60" yCoord="240"/>
+    </arc>
+    <arc id="P1 to T1" inscription="[0,inf):1" nameOffsetX="0" nameOffsetY="0" source="P1" target="T1" type="transport" weight="1">
+      <arcpath arcPointType="false" id="0" xCoord="255" yCoord="60"/>
+      <arcpath arcPointType="false" id="1" xCoord="255" yCoord="120"/>
+    </arc>
+    <arc id="T1 to P4" inscription="[0,inf):1" nameOffsetX="0" nameOffsetY="0" source="T1" target="P4" type="transport" weight="1">
+      <arcpath arcPointType="false" id="0" xCoord="255" yCoord="150"/>
+      <arcpath arcPointType="false" id="1" xCoord="255" yCoord="240"/>
+    </arc>
+  </net>
+  <query active="true" approximationDenominator="0" capacity="3" discreteInclusion="false" enableOverApproximation="false" enableUnderApproximation="false" extrapolationOption="AUTOMATIC" gcd="true" hashTableSize="MB_16" inclusionPlaces="*NONE*" name="Query Comment/Name Here" overApproximation="false" pTrie="true" query="EF (TAPN1.P3 == 1 and TAPN1.P2 == 1)" reduction="false" reductionOption="STANDARD" searchOption="BFS" symmetry="false" timeDarts="true" traceOption="FASTEST" useStubbornReduction="true"/>
+  <k-bound bound="3"/>
+</pnml>
+```
+
 
 ### Version 1 Format
 
