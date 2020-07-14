@@ -16,6 +16,7 @@ In version 3.5.0 the XML files was renamed from XML to tapn, it however still us
 
 The version 1 format was a naive extension of the original PIPE xml/PNML format. Used from version 0 to version 2 of TAPAAL.
 
+XML Output from version 1.1
 ``` xml
 <?xml version="1.0" encoding="ISO-8859-1"?><pnml>
     <net id="Net-One" type="P/T net">
@@ -396,3 +397,5 @@ The version 1 format was a naive extension of the original PIPE xml/PNML format.
     </net>
 </pnml>
 ```
+NB
+  *  It seems that transparent annotations property transparent is not saved
