@@ -15,7 +15,7 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 | D  |              |        |         |
 | D  |   shift      |  Automatic Net Layout      |         |
 | D  |   shortcut   |  Export the net to PNML format      |         |
-| D  |   shortcut + shift  |  Export multiple nets into PNML together with the XML queries, while removing the timing information      |         |
+| D  |   shortcut + shift  |  Batch Export to PNML and XML Queries      |         |
 | E  |              |        |         |
 | F  |              |  Delay and Fire      | Only in animation mode        |
 | F  |   shortcut   | Workflow analysis       |         |
