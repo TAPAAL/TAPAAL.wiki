@@ -1,5 +1,5 @@
 # Shortcut Keys
 
-|Key | Action | Comment |
-|----|--------|---------|
-| A  |        |         |
+|Key | Modifier Key | Action | Comment |
+|----|--------------|--------|---------|
+| A  |              |        |         |
