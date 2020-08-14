@@ -17,7 +17,7 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 | D  |   shortcut   |  Export the net to PNML format      |         |
 | D  |   shortcut + shift  |  Export multiple nets into PNML together with the XML queries, while removing the timing information      |         |
 | E  |              |        |         |
-| F  |              |        |         |
+| F  |              |  Delay and Fire      | Only in animation mode        |
 | F  |   shortcut   | Workflow analysis       |         |
 | G  |              |   Cycle grid size     |         |
 | G  |   shift      |   Align to Grid     |         |
@@ -70,4 +70,7 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 | 7 | shortcut | Display intervals [0,inf) | |
 | 8 | shortcut | Display tool tips | |
 | 9 | shortcut | Display token age  | |
-
+| RIGHT | | Step forward | Only in Animation Mode |
+| LEFT | | Step backward | Only in Animation Mode |
+| UP | | Previous Component | |
+| DOWN | Next Component | | |
