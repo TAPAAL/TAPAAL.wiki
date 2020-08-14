@@ -73,4 +73,4 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 | RIGHT | | Step forward | Only in Animation Mode |
 | LEFT | | Step backward | Only in Animation Mode |
 | UP | | Previous Component | |
-| DOWN | Next Component | | |
+| DOWN | | Next Component | | 
