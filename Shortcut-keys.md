@@ -7,19 +7,28 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 |----|--------------|--------|---------|
 | A  |              |        |         |
 | B  |              |        |         |
+| B  |   shortcut      | Batch processing       |         |
 | C  |              |        |         |
 | C  |   shortcut   | Copy selection       |         |
 | D  |              |        |         |
+| D  |   shortcut   |  Export the net to PNML format      |         |
+| D  |   shortcut + shift  |  Export multiple nets into PNML together with the XML queries, while removing the timing information      |         |
 | E  |              |        |         |
 | F  |              |        |         |
-| G  |              |        |         |
+| F  |   shortcut   | Workflow analysis       |         |
+| G  |              |   Cycle grid size     |         |
+| G  |   shift      |   Align to Grid     |         |
 | G  |  shortcut    |   Export the net to PNG format     |         |
 | H |   | | |
+| H | shortcut      | Export the queries to XML format | |
 | I |   | | |
+| I | shortcut        | Net statistics | |
 | J |   | | |
 | K |   | | |
 | L |   | | |
+| L | shortcut      | Export the net to LaTex (TikZ) format | |
 | M |   | | |
+| M | shortcut        | Verify query | |
 | N |   | | |
 | N | shotcut  | Create a new Petri Net | |
 | O |   | | |
@@ -40,4 +49,6 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 | W | shortcut  | Close the current tab | |
 | X |   | | |
 | Y |   | | |
+| Y | shortcut      | Redo | |
 | Z |   | | |
+| Z | shortcut    | Undo | |
