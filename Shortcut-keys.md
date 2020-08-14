@@ -5,12 +5,14 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 
 |Key | Modifier Key | Action | Comment |
 |----|--------------|--------|---------|
-| A  |              |        |         |
+| A  |              |  Arc      | Only in draw mode        |
 | B  |              |        |         |
 | B  |   shortcut      | Batch processing       |         |
 | C  |              |        |         |
 | C  |   shortcut   | Copy selection       |         |
+| C  |   shortcut + shift  | Merge net components       |         |
 | D  |              |        |         |
+| D  |   shift      |  Automatic Net Layout      |         |
 | D  |   shortcut   |  Export the net to PNML format      |         |
 | D  |   shortcut + shift  |  Export multiple nets into PNML together with the XML queries, while removing the timing information      |         |
 | E  |              |        |         |
@@ -21,29 +23,31 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 | G  |  shortcut    |   Export the net to PNG format     |         |
 | H |   | | |
 | H | shortcut      | Export the queries to XML format | |
-| I |   | | |
+| I |   | Inhibitor arc | Only in draw mode |
 | I | shortcut        | Net statistics | |
-| J |   | | |
-| K |   | | |
+| J |   | Zoom In| |
+| K |   | Zoom out| |
 | L |   | | |
 | L | shortcut      | Export the net to LaTex (TikZ) format | |
 | M |   | | |
 | M | shortcut        | Verify query | |
-| N |   | | |
+| N |   | Annotation | Only in draw mode |
 | N | shotcut  | Create a new Petri Net | |
 | O |   | | |
 | O | shortcut  | Open  | |
-| P | | | |
+| P | | Place | Only in draw mode |
 | P | shortcut  | Print | |
 | Q |  shortcut | Close the program | |
-| R |   | | |
+| R |   | Transport arc | Only in draw mode |
 | R | shortcut | Import MCC queries in XML format | |
-| S |   | | |
+| S |   | Select | Only in draw mode |
 | S |  shortcut   | Save | |
 | S |  shortcut + shift   | Save as| |
-| T |   | | |
+| T |   | Transition | Only in draw mode |
 | T | shortcut   | Export the net to PostScript format | |
 | U |   | | |
+| U |  shortcut | Increase node spacing | |
+| U | shift  | Decrease node spacing | |
 | V |   | | |
 | W |   | | |
 | W | shortcut  | Close the current tab | |
@@ -52,3 +56,16 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 | Y | shortcut      | Redo | |
 | Z |   | | |
 | Z | shortcut    | Undo | |
+| DEL | | Delete selection | | 
+| + | | Add token | Only in draw mode | 
+| - | | Delete token | Only in draw mode | 
+| 0 | | | |
+| 1 | shortcut | Display components | |
+| 2 | shortcut | Display shared places/transitions| |
+| 3 | shortcut | Display queries| |
+| 4 | shortcut | Display constants| |
+| 5 | shortcut | Display enabled transitions | |
+| 6 | shortcut | Display future-enabled transitions | |
+| 7 | shortcut | Display intervals [0,inf) | |
+| 8 | shortcut | Display tool tips | |
+| 9 | shortcut | Display token age  | |
