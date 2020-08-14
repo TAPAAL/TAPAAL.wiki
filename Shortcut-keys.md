@@ -6,6 +6,7 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 |Key | Modifier Key | Action | Comment |
 |----|--------------|--------|---------|
 | A  |              |  Arc      | Only in draw mode        |
+| A  |   shortcut   |  Select All      | Only in draw mode        |
 | B  |              |        |         |
 | B  |   shortcut      | Batch processing       |         |
 | C  |              |        |         |
@@ -29,7 +30,7 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 | K |   | Zoom out| |
 | L |   | | |
 | L | shortcut      | Export the net to LaTex (TikZ) format | |
-| M |   | | |
+| M |   | Simulation mode | |
 | M | shortcut        | Verify query | |
 | N |   | Annotation | Only in draw mode |
 | N | shotcut  | Create a new Petri Net | |
@@ -69,3 +70,4 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 | 7 | shortcut | Display intervals [0,inf) | |
 | 8 | shortcut | Display tool tips | |
 | 9 | shortcut | Display token age  | |
+
