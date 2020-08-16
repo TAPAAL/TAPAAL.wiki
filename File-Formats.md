@@ -11,6 +11,16 @@ When loading a net TAPAAL will first try to load it using the current format, if
 
 In version 3.5.0 the XML files was renamed from XML to tapn, it however still uses the 2.0 file format.
 
+In the current trunk (expected version 4.0) the feature tag was added
+```
+<pnml>
+  [...]
+  <feature isGame="false" isTimed="true"/>
+</pnml>
+```
+The tag defines a projection from the general (Color Timed Arc Petrinet Game) to a subset. The gui uses this to restrict the features that can be used.
+The feature tag does not change how the net is saved or parsed, its only used for an visual projecton. 
+
 ``` XML
 
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
