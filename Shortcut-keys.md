@@ -10,6 +10,7 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 | A  |   shortcut   |  Select All      | Only in draw mode        |
 | B  |              |        |         |
 | B  |   shortcut      | Batch processing       |         |
+| B  |   Ctrl + Alt + Shift      | Break Execution       | Only used in debug mode        |
 | C  |              |        |         |
 | C  |   shortcut   | Copy selection       |         |
 | C  |   shortcut + shift  | Merge net components       |         |
