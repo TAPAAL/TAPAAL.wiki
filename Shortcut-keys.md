@@ -18,7 +18,7 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 | D  |   shift      |  Automatic Net Layout      |         |
 | D  |   shortcut   |  Export the net to PNML format      |         |
 | D  |   shortcut + shift  |  Batch Export to PNML and XML Queries      |         |
-| E  |              |        |         |
+| E  |              |  Toggle control/environment transition      |  Only in draw mode       |
 | F  |              |  Delay and Fire      | Only in animation mode        |
 | F  |   shortcut   | Workflow analysis       |         |
 | G  |              |   Cycle grid size     |         |
@@ -48,7 +48,7 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 | S |  shortcut + shift   | Save as| |
 | T |   | Transition | Only in draw mode |
 | T | shortcut   | Export the net to PostScript format | |
-| U |   | | |
+| U |   | Toggle urgent/non-urgent transition| Only in draw mode |
 | U |  shortcut | Increase node spacing | |
 | U | shift  | Decrease node spacing | |
 | V |   | | |
