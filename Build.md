@@ -1,6 +1,4 @@
-TAPAAL offers two ways to build the source gradle.
-
-To build / run tapaal during development we recommend using the new gradle build scripts. Most IDEs understands and integrates this into the gui.
+To build / run tapaal during development we recommend using the gradle build scripts. Most IDEs understands and integrates this into the gui.
 
 To run gradle from commandline use the bootstrap scripts included in VCS, (gradlew for unix, gradlew.bat for Windows).
 Remember to set JAVA_HOME to point to the location of your JDK.
