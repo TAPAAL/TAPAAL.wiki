@@ -51,10 +51,10 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 | U |   | Toggle urgent/non-urgent transition| Only in draw mode |
 | U |  shortcut | Increase node spacing | |
 | U | shift  | Decrease node spacing | |
-| V |   | | |
+| V | shotcut  | Paste | |
 | W |   | | |
 | W | shortcut  | Close the current tab | |
-| X |   | | |
+| X | shortcut  | Cut | |
 | Y |   | | |
 | Y | shortcut      | Redo | |
 | Z |   | | |
