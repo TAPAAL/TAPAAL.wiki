@@ -49,3 +49,11 @@ Always create a Constructor for a class (also the default constructor). All clas
 ## Types 
 
 We always prefer using Double over float, as java internally uses Double to represent floating point numbers. Unless there is a provable performance gain in using float, we always use Double. 
+
+## Comments and TODO
+
+When adding comments you can highlight it using one of the following tags: 
+
+  * XXX: something that is bogus but works
+  * FIXME: something that is bogus and broken
+  * TODO: A note to the author or teams about missing implementation or stuff that need to be revisited before final merge. TODO tags should never be committed to the main branch. 
