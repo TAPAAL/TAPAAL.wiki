@@ -18,6 +18,7 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 | D  |   shift      |  Automatic Net Layout      |         |
 | D  |   shortcut   |  Export the net to PNML format      |         |
 | D  |   shortcut + shift  |  Batch Export to PNML and XML Queries      |         |
+| E  |   shortcut   |  View and modify the location of verification engines      |         |
 | E  |              |  Toggle control/environment transition      |  Only in draw mode       |
 | F  |              |  Delay and Fire      | Only in animation mode        |
 | F  |   shortcut   | Workflow analysis       |         |
@@ -32,13 +33,13 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 | J | shortcut        | Zoom In| |
 | K |   | | |
 | K | shortcut        | Zoom out| |
-| L |   | | |
+| L |   | Uncontrollable transition | Only in draw mode |
 | L | shortcut      | Export the net to LaTex (TikZ) format | |
 | M |   | Simulation mode | |
 | M | shortcut        | Verify query | |
 | N |   | Annotation | Only in draw mode |
-| N | shotcut  | Create a new Petri Net | |
-| O |   | | |
+| N | shortcut  | Create a new Petri Net | |
+| O |   | Uncontrollable urgent transition | Only in draw mode |
 | O | shortcut  | Open  | |
 | P | | Place | Only in draw mode |
 | P | shortcut  | Print | |
@@ -53,27 +54,27 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 | U |   | Toggle urgent/non-urgent transition| Only in draw mode |
 | U |  shortcut | Increase node spacing | |
 | U | shift  | Decrease node spacing | |
-| V | shotcut  | Paste | |
+| V | shortcut  | Paste | |
 | W |   | | |
 | W | shortcut  | Close the current tab | |
 | X | shortcut  | Cut | |
-| Y |   | | |
+| Y |   | Urgent transition | Only in draw mode |
 | Y | shortcut      | Redo | |
 | Z |   | | |
 | Z | shortcut    | Undo | |
 | DEL | | Delete selection | | 
 | + | | Add token | Only in draw mode | 
 | - | | Delete token | Only in draw mode | 
-| 0 | | | |
+| 0 | shortcut | Display token age | |
 | 1 | shortcut | Display components | |
 | 2 | shortcut | Display shared places/transitions| |
 | 3 | shortcut | Display queries| |
 | 4 | shortcut | Display constants| |
-| 5 | shortcut | Display enabled transitions | |
-| 6 | shortcut | Display future-enabled transitions | |
-| 7 | shortcut | Display intervals [0,inf) | |
-| 8 | shortcut | Display tool tips | |
-| 9 | shortcut | Display token age  | |
+| 5 | shortcut | Display colored tokens | |
+| 6 | shortcut | Display enabled transitions | |
+| 7 | shortcut | Display future-enabled transitions | |
+| 8 | shortcut | Display intervals [0,inf) | |
+| 9 | shortcut | Display tool tips | |
 | RIGHT | | Step forward | Only in Animation Mode |
 | LEFT | | Step backward | Only in Animation Mode |
 | UP | | Previous Component | |
