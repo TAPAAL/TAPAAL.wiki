@@ -28,8 +28,10 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 | H | shortcut      | Export the queries to XML format | |
 | I |   | Inhibitor arc | Only in draw mode |
 | I | shortcut        | Net statistics | |
-| J |   | Zoom In| |
-| K |   | Zoom out| |
+| J |   | | |
+| J | shortcut        | Zoom In| |
+| K |   | | |
+| K | shortcut        | Zoom out| |
 | L |   | | |
 | L | shortcut      | Export the net to LaTex (TikZ) format | |
 | M |   | Simulation mode | |
