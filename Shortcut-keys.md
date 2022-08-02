@@ -18,10 +18,11 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 | D  |   shift      |  Automatic Net Layout      |         |
 | D  |   shortcut   |  Export the net to PNML format      |         |
 | D  |   shortcut + shift  |  Batch Export to PNML and XML Queries      |         |
-| E  |   shortcut   |  View and modify the location of verification engines      |         |
 | E  |              |  Toggle control/environment transition      |  Only in draw mode       |
+| E  |   shortcut   |  View and modify the location of verification engines      |         |
 | F  |              |  Delay and Fire      | Only in animation mode        |
 | F  |   shortcut   | Workflow analysis       |         |
+| F  |   shift   | Show color types/variables/constants       |         |
 | G  |              |   Cycle grid size     |         |
 | G  |   shift      |   Align to Grid     |         |
 | G  |  shortcut    |   Export the net to PNG format     |         |
@@ -43,6 +44,7 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 | O | shortcut  | Open  | |
 | P | | Place | Only in draw mode |
 | P | shortcut  | Print | |
+| Q |   | | |
 | Q |  shortcut | Close the program | |
 | R |   | Transport arc | Only in draw mode |
 | R | shortcut | Import MCC queries in XML format | |
@@ -54,9 +56,11 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 | U |   | Toggle urgent/non-urgent transition| Only in draw mode |
 | U |  shortcut | Increase node spacing | |
 | U | shift  | Decrease node spacing | |
+| V |   | | |
 | V | shortcut  | Paste | |
-| W |   | | |
+| W |   | Delay one time unit | Only in animation mode |
 | W | shortcut  | Close the current tab | |
+| X |   | | |
 | X | shortcut  | Cut | |
 | Y |   | Urgent transition | Only in draw mode |
 | Y | shortcut      | Redo | |
@@ -75,7 +79,7 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 | 7 | shortcut | Display future-enabled transitions | |
 | 8 | shortcut | Display intervals [0,inf) | |
 | 9 | shortcut | Display tool tips | |
-| RIGHT | | Step forward | Only in Animation Mode |
-| LEFT | | Step backward | Only in Animation Mode |
+| RIGHT | | Step forward | Only in animation Mode |
+| LEFT | | Step backward | Only in animation Mode |
 | UP | | Previous Component | |
 | DOWN | | Next Component | | 
