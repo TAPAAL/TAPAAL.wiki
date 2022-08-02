@@ -62,6 +62,7 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 | W | shortcut  | Close the current tab | |
 | X |   | | |
 | X | shortcut  | Cut | |
+| X | shift  | Import an untimed net in the PNML format  | |
 | Y |   | Urgent transition | Only in draw mode |
 | Y | shortcut      | Redo | |
 | Z |   | | |
