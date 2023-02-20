@@ -36,6 +36,7 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 | K | shortcut        | Zoom out| |
 | L |   | Uncontrollable transition | Only in draw mode |
 | L | shortcut      | Export the net to LaTex (TikZ) format | |
+| L | shortcut + shift     | Verify net by performing a background save/load | Only if debug is enabled |
 | M |   | Simulation mode | |
 | M | shortcut        | Verify query | |
 | N |   | Annotation | Only in draw mode |
