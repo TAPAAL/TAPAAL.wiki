@@ -30,6 +30,7 @@ Shortcut depends on OS, normally Ctrl on Linux/Windows and Cmd on Mac OS
 | H | shortcut      | Export the queries to XML format | |
 | I |   | Inhibitor arc | Only in draw mode |
 | I | shortcut        | Net statistics | |
+| I | shortcut + shift       | Inspect net | Debug only |
 | J |   | | |
 | J | shortcut        | Zoom In| |
 | K |   | | |
