@@ -143,4 +143,21 @@ In order to get merged you commit need the following status:
   - The request has a commit message
   - The Java code builds without errors after the merge
 
+## Team work
+All TAPAAL developers and regular contributor has access to the github [TAPAAL-Developers team](https://github.com/TAPAAL-Developers). 
 
+When we working on a features that require contributions from several developers, we recommend you create your branch in the TAPAAL Developers team. This way other people in the TAPAAL developer team can do changes directly to the branch.
+
+If you are not a member and want to be send us an email at tapaal@cs.aau.dk. 
+
+To push to the TAPAAL Developer Team first setup a new remote: 
+
+```
+git remote add dev <REPO-URL> # Copy repo URL from the tapaal-developers page.
+```
+
+To push a branch to tapaal-developer team: 
+
+```
+git push -u dev HEAD 
+```
