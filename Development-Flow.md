@@ -1,0 +1,144 @@
+The TAPAAL project uses github.com for code-hosting and bug management.
+
+The TAPAAL project is hosted at: [www.launchpad.net/tapaal](https://github.com/TAPAAL)
+
+All developers are encourage to get familiar with git and github.
+
+TAPAAL uses a decentralized developer workflow with an automatic gatekeeper.
+This means that it is not possible to directly push/commit to trunk and series branches. Instead, developers will create local branches and submit changes to the main branch via pull requests. When working with larger changes the TAPAAL development teams might use the [team TAPAAL Developers](https://github.com/TAPAAL-Developers) to share branches. 
+
+The TAPAAL projects consists of a number of subprojects eg. the TAPAAL GUI, verifypn etc. Each subproject is hosted in its own git repository. The following covers the basic workflow shared for all subproject of TAPAAL.
+
+# Working with Github
+ 
+## Before committing the first time 
+
+Before committing make sure that you are properly identified in git:
+``` bash
+git config user.name
+git config user.email
+```
+
+This will show you your name and email as configured for git.
+If this is not the case, please correct it by running the command:
+``` bash
+git config user.name "<YOUR NAME>"
+git config user.email "<YOUR EMAIL>"
+``` 
+Make sure that the e-mail used is linked with your github profile.
+
+## Make a fork & checkout the code
+
+To get started on development we recommend that you start by creating a personal fork of the project you are working on. 
+Goto the main github page for the subproject you are working on a select the fork button: 
+
+![image](https://github.com/TAPAAL/TAPAAL/assets/1086483/e3d5ee2f-ddd3-47be-b045-9331aed74718)
+
+and select "Create a fork". 
+
+Now start by creating a local checkout of the code. 
+
+In github locate and press the "Code" button: 
+
+![image](https://github.com/TAPAAL/TAPAAL/assets/1086483/9b94faa7-6e34-4f64-97a4-a360d3e55f95)
+
+Select SSH and copy the repo URL. 
+
+On your local computer create a local checkout of the code by running: 
+
+```
+git clone <REPO-URL>
+```
+
+## Create a branch and start developing
+
+Now you can create a branch by running: 
+``` bash 
+git checkout -c <BRANCHNAME>
+```
+
+We suggest naming branches for bug fixes according to the bug/story number (eg fix-832652).
+
+Now hack way.
+
+## Before Committing 
+
+Before committing remember to go through the following steps.
+  - Check that the commit implements/fixes the feature/but it is meant to. A commit should be a complete and comprehensive patch to the system. Do not split up a change in many small commits.
+  - Please avoid mixing features and refactorings in the same branches. Instead, split your refactoring out in a separate branch. Having a mixture of features and refactoring's in the same branch makes it harder to resolve merge conflicts.
+  - Check that no new files are forgotten by running git status
+  - Check that debug-code or other test changes are not included in the commit by running "bzr diff" and LOOK at the diff.
+  - Check that the code still builds and tests passes (run gradlew build)
+  - Check that TAPAAL still runs after changes (run gardlew run)
+  - Now you are ready to commit.
+
+## Commiting 
+When you create a commit for TAPAAL branch include the issue number of the bug or feature you are working on.
+
+``` bash
+git commit
+```
+
+Always remember to specify a meaningful commit message.
+## Commit message 
+
+The first line of the commit message is used summary and appears many places
+as a summary of the commit. So a descriptive yet concise first line is
+important. It should also include the issue number of the feature / bug you are working on. 
+
+For trivial fixes only specify the first line.
+For larger patches give a short and concise description in summary line.
+Use a blank line before giving a longer description of the patch.
+
+If you are fixing a bug, always remember to specify the bug number in the
+commit message summary. Eg. "Fix for bug #1234".
+
+Example commit message for bug (fictive):
+```
+Implemented check for verifyta version, fixes bug #1234
+
+Added a function that check the verifyta executable version number before
+verifyta is started. Added a wrapper function for call to verifyta, remember
+to use this new wrapper function.
+```
+
+Example commit message for feature (fictive):
+```
+Added right-click menu to verify if location is reachable (#1234)
+
+Allows you to click an location and select "Is reachable" and it 
+will automatically create a run query to test if the location is 
+reachable. 
+```
+
+In order to make the commit message look good, remember to break lines before
+80 chars. (Std. width of a unix shell)
+
+## Publish you changes
+
+In order for others to see your branch you need to upload it to github. This is done using
+
+``` bash
+git push -u origin HEAD # Newer version of git can be configured to push new branches using only git push
+```
+
+The result of the push command will include a link that directly creates a pull request. You can also manually create the pull request from the [github UI](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork).
+
+## Getting your changes into TAPAAL
+
+In order to get you code into main you need to create a pull request. Make sure the pull request is marked as ready for review and allows the TAPAAL core team to update the branch. 
+
+After submitting a pull request an automatic workflow will run that makes sure that the code compiles and tests can still run. 
+After this a developer of the TAPAAL dev team will review your changes. This might include comments and request for code changes, or they might themself add required code changes to your branch. 
+
+After the review is approved (and including code changes), the pull request will be set to approved and will be pulled into main by the TAPAAL core team.
+
+In order to get merged you commit need the following status:
+
+  - The merge requested has the status approved
+  - At least two people has set the status approved
+  - No one has set the status reject
+  - The request has a commit message
+  - The Java code builds without errors after the merge
+
+
