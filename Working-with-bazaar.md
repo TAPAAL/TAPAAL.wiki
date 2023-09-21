@@ -1,4 +1,4 @@
-* This page is Archived. TAPAAL now uses git for version control.*
+_**This page is Archived. TAPAAL now uses git for version control**_
 
 # Installing bazaar 
 
