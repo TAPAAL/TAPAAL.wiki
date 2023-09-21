@@ -11,9 +11,9 @@ The TAPAAL projects consists of a number of subprojects eg. the TAPAAL GUI, veri
 
 # Working with Github
  
-## Before committing the first time 
+## Setup GIT
 
-Before committing make sure that you are properly identified in git:
+Before starting make sure that you are properly identified in git:
 ``` bash
 git config user.name
 git config user.email
@@ -26,6 +26,8 @@ git config user.name "<YOUR NAME>"
 git config user.email "<YOUR EMAIL>"
 ``` 
 Make sure that the e-mail used is linked with your github profile.
+
+Also make sure that you have setup a SSH key for accessing github. [Github Docs - Setup SSH Key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
 
 ## Make a fork & checkout the code
 
