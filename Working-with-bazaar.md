@@ -1,3 +1,5 @@
+* This page is Archived. TAPAAL now uses git for version control.*
+
 # Installing bazaar 
 
   * For linux/mac: use https://www.breezy-vcs.org/
