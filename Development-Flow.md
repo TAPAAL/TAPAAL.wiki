@@ -155,7 +155,9 @@ git reset --hard upsteam main
 
 ## Getting your changes into TAPAAL
 
-In order to get you to code into main you need to create a pull request. Make sure the pull request is marked as ready for review and the allows the TAPAAL core team to update the branch option is checked. 
+In order to get you to code into main you need to create a pull request. Make sure the pull request is marked as ready for review and allows the TAPAAL core team to update the branch option is checked. 
+
+Also make sure the the title and description of the pull request makes it clear what changes are made and why.
 
 After submitting a pull request an automatic workflow will run that makes sure that the code compiles and tests can still run. 
 After this a developer of the TAPAAL dev team will review your changes. This might include comments and request for code changes, or they might themself add required code changes to your branch. 
