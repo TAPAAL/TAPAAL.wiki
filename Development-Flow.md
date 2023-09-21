@@ -124,6 +124,8 @@ git push -u origin HEAD # Newer version of git can be configured to push new bra
 
 The result of the push command will include a link that directly creates a pull request. You can also manually create the pull request from the [github UI](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork).
 
+For larger changes we recommend that you start by publishing your branch and creates a Work-in-progress pull request. This way everyone can see you are working on a issue. When the work is done and ready click the "Ready for review" button. 
+
 ## Getting your changes into TAPAAL
 
 In order to get you code into main you need to create a pull request. Make sure the pull request is marked as ready for review and allows the TAPAAL core team to update the branch. 
