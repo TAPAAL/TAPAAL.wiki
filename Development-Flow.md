@@ -1,13 +1,11 @@
 The TAPAAL project uses github.com for code-hosting and bug management.
 
-The TAPAAL project is hosted at: [www.launchpad.net/tapaal](https://github.com/TAPAAL)
-
-All developers are encourage to get familiar with git and github.
+All developers are encouraged to get familiar with git and github.
 
 TAPAAL uses a decentralized developer workflow with an automatic gatekeeper.
 This means that it is not possible to directly push/commit to trunk and series branches. Instead, developers will create local branches and submit changes to the main branch via pull requests. When working with larger changes the TAPAAL development teams might use the [team TAPAAL Developers](https://github.com/TAPAAL-Developers) to share branches. 
 
-The TAPAAL projects consists of a number of subprojects eg. the TAPAAL GUI, verifypn etc. Each subproject is hosted in its own git repository. The following covers the basic workflow shared for all subproject of TAPAAL.
+The TAPAAL projects consist of a number of subprojects eg. TAPAAL GUI, verifypn etc. Each subproject is hosted in its own git repository. The following covers the basic workflow shared for all subprojects of TAPAAL.
 
 # Working with Github
  
@@ -32,7 +30,7 @@ Also make sure that you have setup a SSH key for accessing github. [Github Docs 
 ## Make a fork & checkout the code
 
 To get started on development we recommend that you start by creating a personal fork of the project you are working on. 
-Goto the main github page for the subproject you are working on a select the fork button and select "Create Fork": 
+Goto the main github page for the subproject you are working on and select the fork button and select "Create Fork": 
 
 ![image](https://github.com/TAPAAL/TAPAAL/assets/1086483/e3d5ee2f-ddd3-47be-b045-9331aed74718)
 
@@ -54,6 +52,7 @@ Now you can create a branch by running:
 ``` bash 
 git checkout -c <BRANCHNAME>
 ```
+You should always make sure that new branches from the main branch. To list local branch run `git branch` to change between branches use `git switch <branchname>`.
 
 We suggest naming branches for bug fixes according to the bug/story number (eg fix-832652).
 
@@ -62,23 +61,26 @@ Now hack way.
 ## Before Committing 
 
 Before committing remember to go through the following steps.
-  - Check that the commit implements/fixes the feature/but it is meant to. A commit should be a complete and comprehensive patch to the system. Do not split up a change in many small commits.
-  - Please avoid mixing features and refactorings in the same branches. Instead, split your refactoring out in a separate branch. Having a mixture of features and refactoring's in the same branch makes it harder to resolve merge conflicts.
-  - Check that no new files are forgotten by running git status
-  - Check that debug-code or other test changes are not included in the commit by running "bzr diff" and LOOK at the diff.
   - Check that the code still builds and tests passes (run gradlew build)
   - Check that TAPAAL still runs after changes (run gardlew run)
+  - Check that the commit implements/fixes the feature/but it is meant to. A commit should be a complete and comprehensive patch to the system. Do not split up a change in many small commits.
+  - Check that no new files are forgotten by running git status
+  - Check that debug-code or other test changes are not included in the commit by running "bzr diff" and LOOK at the diff.
   - Now you are ready to commit.
+
+Please avoid mixing features and refactorings in the same branches. Instead, split your refactoring out in a separate branch. Having a mixture of features and refactorings in the same branch makes it harder to resolve merge conflicts.
 
 ## Commiting 
 When you create a commit for TAPAAL branch include the issue number of the bug or feature you are working on.
+Make sure you changes are staged for commit by using `git add`
 
 ``` bash
 git commit
 ```
 
 Always remember to specify a meaningful commit message.
-## Commit message 
+
+### Commit message 
 
 The first line of the commit message is used summary and appears many places
 as a summary of the commit. So a descriptive yet concise first line is
@@ -112,7 +114,7 @@ reachable.
 In order to make the commit message look good, remember to break lines before
 80 chars. (Std. width of a unix shell)
 
-## Publish you changes
+## Publish your changes
 
 In order for others to see your branch you need to upload it to github. This is done using
 
@@ -125,6 +127,31 @@ The result of the push command will include a link that directly creates a pull 
 In the UI you should also link any issues related to the branch you are working on. If a issue id is used in a commit message it will automatically be linked. 
 
 For larger changes, we recommend that you start by publishing your branch and create a Work-in-progress pull request. This way everyone can see you are working on an issue. When the work is done and ready click the "Ready for review" button. 
+
+## Syncing changes
+When creating a fork on github you create a copy of the full github repository. You will need to manually keep the main branch in sync with the main repo changes.
+
+We normally talk about repos hosted at github.com/tapaal as *upstream* and your local fork as *origin*. To sync the main branch between origin and upstream we need to setup a new remote: 
+
+```
+git remote add upstream <REPO-URL>
+```
+
+After the remote is added you can pull changes from upstream to you fork: 
+
+```
+git switch main
+git fetch upstream
+git pull
+```
+
+You should never commit directly to the main branch of your fork. You can always restore the main branch by running 
+
+``` bash 
+git switch main
+git reset --hard upsteam main
+```  
+*NOTICE:* this will delete all local changes to the branch.
 
 ## Getting your changes into TAPAAL
 
