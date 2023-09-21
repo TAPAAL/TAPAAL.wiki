@@ -119,7 +119,7 @@ In order to make the commit message look good, remember to break lines before
 In order for others to see your branch you need to upload it to github. This is done using
 
 ``` bash
-git push -u origin HEAD # Newer version of git can be configured to push new branches using only git push
+git push -u origin HEAD
 ```
 
 The result of the push command will include a link that directly creates a pull request. You can also manually create the pull request from the [github UI](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork).
