@@ -32,13 +32,9 @@ Also make sure that you have setup a SSH key for accessing github. [Github Docs 
 ## Make a fork & checkout the code
 
 To get started on development we recommend that you start by creating a personal fork of the project you are working on. 
-Goto the main github page for the subproject you are working on a select the fork button: 
+Goto the main github page for the subproject you are working on a select the fork button and select "Create Fork": 
 
 ![image](https://github.com/TAPAAL/TAPAAL/assets/1086483/e3d5ee2f-ddd3-47be-b045-9331aed74718)
-
-and select "Create a fork". 
-
-Now start by creating a local checkout of the code. 
 
 In github locate and press the "Code" button: 
 
@@ -86,7 +82,7 @@ Always remember to specify a meaningful commit message.
 
 The first line of the commit message is used summary and appears many places
 as a summary of the commit. So a descriptive yet concise first line is
-important. It should also include the issue number of the feature / bug you are working on. 
+important. All commits should also include the issue number of the feature / bug you are working on. 
 
 For trivial fixes only specify the first line.
 For larger patches give a short and concise description in summary line.
@@ -126,11 +122,13 @@ git push -u origin HEAD # Newer version of git can be configured to push new bra
 
 The result of the push command will include a link that directly creates a pull request. You can also manually create the pull request from the [github UI](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork).
 
-For larger changes we recommend that you start by publishing your branch and creates a Work-in-progress pull request. This way everyone can see you are working on a issue. When the work is done and ready click the "Ready for review" button. 
+In the UI you should also link any issues related to the branch you are working on. If a issue id is used in a commit message it will automatically be linked. 
+
+For larger changes, we recommend that you start by publishing your branch and create a Work-in-progress pull request. This way everyone can see you are working on an issue. When the work is done and ready click the "Ready for review" button. 
 
 ## Getting your changes into TAPAAL
 
-In order to get you code into main you need to create a pull request. Make sure the pull request is marked as ready for review and allows the TAPAAL core team to update the branch. 
+In order to get you to code into main you need to create a pull request. Make sure the pull request is marked as ready for review and the allows the TAPAAL core team to update the branch option is checked. 
 
 After submitting a pull request an automatic workflow will run that makes sure that the code compiles and tests can still run. 
 After this a developer of the TAPAAL dev team will review your changes. This might include comments and request for code changes, or they might themself add required code changes to your branch. 
