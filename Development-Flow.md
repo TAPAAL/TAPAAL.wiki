@@ -78,7 +78,7 @@ Make sure you changes are staged for commit by using `git add`
 git commit
 ```
 
-Always remember to specify a meaningful commit message.
+Always remember to specify a meaningful commit message and to include the story/issue/feature number on all requests.
 
 ### Commit message 
 
